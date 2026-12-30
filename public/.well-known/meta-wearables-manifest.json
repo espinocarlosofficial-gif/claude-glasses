@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Claude",
+  "description": "Ask Claude from your glasses.",
+  "appearance": {
+    "theme_color": "#D97757",
+    "icon": {
+      "src": "../icon-mono.png",
+      "type": "monochrome"
+    }
+  }
+}
